@@ -1,0 +1,7 @@
+{
+  "name": "Socratic Math Tutor",
+  "description": "A compassionate, step-by-step AI math tutor that uses the Socratic method to help students solve complex calculus and algebra problems through image analysis and patient dialogue.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
